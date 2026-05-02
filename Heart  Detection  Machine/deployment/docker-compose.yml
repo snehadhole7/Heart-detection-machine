@@ -1,0 +1,39 @@
+"""
+Docker Compose configuration for Heart Detection System
+"""
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: deployment/Dockerfile
+    ports:
+      - "5000:5000"
+    environment:
+      - ENVIRONMENT=production
+      - FLASK_ENV=production
+    volumes:
+      - ./models:/app/models
+      - ./logs:/app/logs
+    restart: unless-stopped
+
+  app:
+    build:
+      context: .
+      dockerfile: deployment/Dockerfile
+    command: streamlit run app/app.py --server.port=8501
+    ports:
+      - "8501:8501"
+    environment:
+      - ENVIRONMENT=production
+    volumes:
+      - ./models:/app/models
+      - ./logs:/app/logs
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  models:
+  logs:

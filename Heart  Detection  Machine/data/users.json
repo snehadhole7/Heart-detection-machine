@@ -1,0 +1,26 @@
+{
+    "demouser": {
+        "email": "demo@example.com",
+        "password": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+        "created_at": "2026-05-01T14:18:44.932264",
+        "assessments": []
+    },
+    "Sneha": {
+        "email": "2022bec113@sggs.ac.in",
+        "password": "ca20cffd89c01dd095d145f54aa6a2bdb4aead6eaefc1f32d573568659ae8278",
+        "created_at": "2026-05-01T14:22:03.256621",
+        "assessments": []
+    },
+    "unkown": {
+        "email": "unknown@sggs.ac.in",
+        "password": "ca20cffd89c01dd095d145f54aa6a2bdb4aead6eaefc1f32d573568659ae8278",
+        "created_at": "2026-05-01T15:16:21.721935",
+        "assessments": []
+    },
+    "Unknown": {
+        "email": "unkown@sggs.ac.in",
+        "password": "ca20cffd89c01dd095d145f54aa6a2bdb4aead6eaefc1f32d573568659ae8278",
+        "created_at": "2026-05-01T15:34:17.078090",
+        "assessments": []
+    }
+}
